@@ -1,0 +1,7 @@
+C:\Users\juhaszm\source\repos\nemtudom\nemtudom\obj\Debug\nemtudom.csproj.AssemblyReference.cache
+C:\Users\juhaszm\source\repos\nemtudom\nemtudom\obj\Debug\nemtudom.csproj.CoreCompileInputs.cache
+C:\Users\juhaszm\source\repos\nemtudom\nemtudom\bin\Debug\nemtudom.exe.config
+C:\Users\juhaszm\source\repos\nemtudom\nemtudom\bin\Debug\nemtudom.exe
+C:\Users\juhaszm\source\repos\nemtudom\nemtudom\bin\Debug\nemtudom.pdb
+C:\Users\juhaszm\source\repos\nemtudom\nemtudom\obj\Debug\nemtudom.exe
+C:\Users\juhaszm\source\repos\nemtudom\nemtudom\obj\Debug\nemtudom.pdb
